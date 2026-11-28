@@ -22,7 +22,8 @@ p6df::modules::cloudsmith::deps() {
 p6df::modules::cloudsmith::external::brews() {
 
   p6df::core::homebrew::cmd::brew tap cloudsmith-io/cloudsmith-cli
-  p6df::core::homebrew::cmd::brew install cloudsmith-cli
+  p6df::core::homebrew::cmd::brew trust cloudsmith-io/cloudsmith-cli
+  p6df::core::homebrew::cli::brew::install cloudsmith-io/cloudsmith-cli/cloudsmith-cli
 
   p6_return_void
 }
